@@ -1,0 +1,8 @@
+*.exe
+*.o
+*.obj
+a.out
+/a001
+output/
+.vscode/
+tempCodeRunnerFile.*
